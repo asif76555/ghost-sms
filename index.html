@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MULTI SMS PRO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">🔥</div>
+            <h1>MULTI SMS PRO</h1>
+            <p class="subtitle">Premium Bot</p>
+        </div>
+
+        <!-- User Info Card -->
+        <div class="user-card">
+            <div class="user-info">
+                <div class="avatar">👤</div>
+                <div class="details">
+                    <h3 id="userName">Loading...</h3>
+                    <p id="userBalance">💰 Balance: $0.00</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-icon">📞</span>
+                <span class="stat-value" id="numbersCount">0</span>
+                <span class="stat-label">Numbers</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">👥</span>
+                <span class="stat-value" id="refersCount">0</span>
+                <span class="stat-label">Refers</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">🏆</span>
+                <span class="stat-value" id="userRank">Bronze</span>
+                <span class="stat-label">Rank</span>
+            </div>
+        </div>
+
+        <!-- Main Menu Buttons -->
+        <div class="menu-grid">
+            <button class="menu-btn green" onclick="sendAction('get_number')">
+                <span class="btn-icon">💀</span>
+                <span class="btn-text">Get Number</span>
+                <span class="btn-glow"></span>
+            </button>
+
+            <button class="menu-btn blue" onclick="sendAction('wallet')">
+                <span class="btn-icon">💎</span>
+                <span class="btn-text">Wallet</span>
+                <span class="btn-glow"></span>
+            </button>
+
+            <button class="menu-btn purple" onclick="sendAction('refer')">
+                <span class="btn-icon">🎁</span>
+                <span class="btn-text">Refer & Earn</span>
+                <span class="btn-glow"></span>
+            </button>
+
+            <button class="menu-btn orange" onclick="sendAction('profile')">
+                <span class="btn-icon">👤</span>
+                <span class="btn-text">Profile</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+
+        <!-- Premium Badge -->
+        <div class="premium-badge">
+            <span class="badge-icon">⚡</span>
+            <span>Premium Member</span>
+            <span class="badge-icon">⚡</span>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>🔥 Powered by MULTI SMS PRO 🔥</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
